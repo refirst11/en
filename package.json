@@ -10,7 +10,7 @@
   "dependencies": {
     "framer-motion": "^11.18.2",
     "gray-matter": "^4.0.3",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-fukuwarai": "^0.0.8",
@@ -26,9 +26,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
-    "@plumeria/core": "^22.4.2",
-    "@plumeria/eslint-plugin": "^22.4.2",
-    "@plumeria/next-plugin": "^22.4.2",
+    "@plumeria/core": "^22.6.1",
+    "@plumeria/eslint-plugin": "^22.6.1",
+    "@plumeria/next-plugin": "^22.6.1",
     "@shikijs/rehype": "^3.15.0",
     "@types/node": "^22.14.0",
     "@types/react": "19.3.0",
