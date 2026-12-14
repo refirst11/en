@@ -58,14 +58,14 @@ importers:
         specifier: ^9.36.0
         version: 9.39.1
       '@plumeria/core':
-        specifier: ^22.7.2
-        version: 22.7.2
+        specifier: ^22.7.5
+        version: 22.7.5
       '@plumeria/eslint-plugin':
-        specifier: ^22.7.2
-        version: 22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+        specifier: ^22.7.5
+        version: 22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
       '@plumeria/next-plugin':
-        specifier: ^22.7.2
-        version: 22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+        specifier: ^22.7.5
+        version: 22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
       '@shikijs/rehype':
         specifier: ^3.15.0
         version: 3.19.0
@@ -575,98 +575,98 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@plumeria/compiler-android-arm64@22.7.2':
-    resolution: {integrity: sha512-bwd6x49iQJ2PD+XAkDgVV8F79lQrDb9peIqK/7bWgxNkwCJ91A11+mAws81ICtAK4TWhVUPXHO4HyUmTCirPsw==}
+  '@plumeria/compiler-android-arm64@22.7.5':
+    resolution: {integrity: sha512-uEjFezGECaVMYPw2Hx6HKw9Us1JvYwAuYPN4PTNr6OxKvA3QvtRWPEZdOpi4zVFgw6al1Oc1yAvLvZxaAeoC5Q==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [android]
 
-  '@plumeria/compiler-darwin-arm64@22.7.2':
-    resolution: {integrity: sha512-TSu53dJUotdbdZ8Y8oYiikzr7sCOPRqTjFV2/m7zSQQL81PkNXH5vbi9wwGX0koFbd4gHHP2PBywEyweA0vGUA==}
+  '@plumeria/compiler-darwin-arm64@22.7.5':
+    resolution: {integrity: sha512-+3COSi/uKQSOs5TvJImsdir4jfX93u2g0VwmJmsyQOGVyJVbAn3aW2jfw2+dhJpcywZ8tFRka+b9NHhTIAK2ug==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@plumeria/compiler-darwin-x64@22.7.2':
-    resolution: {integrity: sha512-dhj0XccG/WmTx1IPWe5d1SJNWJN6T19zNCwEPp0TaFivKMe/ljH6PAE0vwzZfH+GUw1n9FA7Ej3fiyecTfyKmQ==}
+  '@plumeria/compiler-darwin-x64@22.7.5':
+    resolution: {integrity: sha512-q/j60jl+1SFgwBh9LXAtbPhdgruIjESky0FQqO/ZXRJoX9oNk1+fppFFK/2bLGw4IEDgp79Y5iab+kjRpeiXoA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@plumeria/compiler-freebsd-x64@22.7.2':
-    resolution: {integrity: sha512-dFGk5ZNkrb7PUnTsVPrPA2IQFQnzfMfn9QkPsxzuyKqYKJn/GYNeTle6rPTR7cX1b0WQmtNCrzDHinYz9YTD5A==}
+  '@plumeria/compiler-freebsd-x64@22.7.5':
+    resolution: {integrity: sha512-viKNar0253nLPrbyQcZTZe0g5M6wp6WQOVUMQ/Fvxdm5SJyMoHtOdhFZUPnYJ/feZLpPKw4f1nmJS/T3E8p00w==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [freebsd]
 
-  '@plumeria/compiler-linux-arm-gnueabihf@22.7.2':
-    resolution: {integrity: sha512-tG5JnNWJ5C16I33QmASxmiXCZSQd/VQYPIxQpNZfi34IXugcrn/wbXl6/kCD/Ha78bT+Jh04NcigLlnuF8sivw==}
+  '@plumeria/compiler-linux-arm-gnueabihf@22.7.5':
+    resolution: {integrity: sha512-p59d/nQOvLGw/mhYSgb7OeDZEOPR65kqoW28r/VNVHHKYtCQjyiihA2kUsn3yotu2I2JzxEuUQD+7KnGVgaUeg==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
-  '@plumeria/compiler-linux-arm64-gnu@22.7.2':
-    resolution: {integrity: sha512-B2U8Lil7OCixTLXsPcg43IeX7UX+y1AS69D9zIx7mms1EfK5aIolRHJj0aU+cIrGMF/kZZ8z08E97DjBSETNaA==}
+  '@plumeria/compiler-linux-arm64-gnu@22.7.5':
+    resolution: {integrity: sha512-nu6kDQF1PmfMF0snV+nB/c48JRO7w/N38X8KSTnsASitWOrdXpTVjDhpRY9heHUX8szMd5xxk59KEMksWWZdhw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@plumeria/compiler-linux-arm64-musl@22.7.2':
-    resolution: {integrity: sha512-NcxIMnzWw00TNBWu2wYVuvHZZSWME0bXWcjzYMceP5zugl8v4YLlN/r9cVCTEqGPQQ2BX7tyaOI5J+rYu1k8BQ==}
+  '@plumeria/compiler-linux-arm64-musl@22.7.5':
+    resolution: {integrity: sha512-J3DbyR6nXWhmjwULadiqVX7OaNy5HpBsqan6tQijswhU+DkhMLHTumNj6JBVySkybfivgVK6OUp2iQ/6xjOtPw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@plumeria/compiler-linux-x64-gnu@22.7.2':
-    resolution: {integrity: sha512-zjM6vZIUe91Rd/EWaGPqPiJvGaM+MX0lCsUt2mOKjMqZa2ctP7XlVQd0AbXqhi5ZoIQLDqrsNZWyqAdsfXddSg==}
+  '@plumeria/compiler-linux-x64-gnu@22.7.5':
+    resolution: {integrity: sha512-zLlMMBbHVjBZYCZ/Mt3bwxzdqaOdBCMvBE0WFy3rcR0SzExhm13vL7EMpPx3de7r4vX8vsRWwldZbOrkUzeoDA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@plumeria/compiler-linux-x64-musl@22.7.2':
-    resolution: {integrity: sha512-Dp7ZuY0sw81SjrmmdGbtzK/qsHOzMfTskxQ42O9dDqqbV7/Zvjd67fRAYZ/mSHBPr09G1K5TkGijuUT88VsM6A==}
+  '@plumeria/compiler-linux-x64-musl@22.7.5':
+    resolution: {integrity: sha512-ezSAicHuRv0AbBVt9i4bHL+CBOPHidV540Mn0yjz8e1r5B27hvUT+0glGvArbW6DBdoNa8o4D+LTy72ADzSZgw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@plumeria/compiler-wasm32-wasi@22.7.2':
-    resolution: {integrity: sha512-5yogaufCj+4X+yORT2cEyZyLqLw9EFZIZaETv42xQ1+Tc4UurDwXv7fyIHJyVfSK4s7gOW0BzSLSIzMZshWvIg==}
+  '@plumeria/compiler-wasm32-wasi@22.7.5':
+    resolution: {integrity: sha512-XZ0w5wDY83Q8CnKLDPYl/CMZ1AR5GKFWNanvBxFuiwd9BGnhb6+8RBD8XAPy5ufNwub4aUrRVJQTePmih2Keuw==}
     engines: {node: '>=14.0.0'}
     cpu: [wasm32]
 
-  '@plumeria/compiler-win32-arm64-msvc@22.7.2':
-    resolution: {integrity: sha512-k6PGpzlT5cZ+Ym00mrZ4Dbn/a9cuC6v+IsmW6S5JU07yrY4xu3vIf/C5sFmGa+B1lMYDulRQNyTZ/Bqa40rSEQ==}
+  '@plumeria/compiler-win32-arm64-msvc@22.7.5':
+    resolution: {integrity: sha512-dRy+vMLXrNLl/oOKopdYhmwSdlAEczRtYIV4P7LiLqaCdwoj48SPlsnVa8SRmKbzXjl4p03tcnKfiQlue1IaTw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@plumeria/compiler-win32-x64-msvc@22.7.2':
-    resolution: {integrity: sha512-TPY3PD5kZjzEHMh9VQqX41dmp91Ryq0xyx+QprFIEZc796qOQ0BACiOkVzK0c9L4vyRDEGhefG4cqodcVo2uYw==}
+  '@plumeria/compiler-win32-x64-msvc@22.7.5':
+    resolution: {integrity: sha512-tG5bhpR3DXFQBF6Il28Eck1QbzgZOkhskx/6vdm3f8HzjOVUK2TeL2ilAsC0gEJPfEBHO84oR4W62cwflzYZGw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@plumeria/compiler@22.7.2':
-    resolution: {integrity: sha512-1Zs8krB+hWGJkBdHGnSm/DXLP8s5KzvKGdBrNS50O0TA0JYnmRF2DbyxZIBR3pazoh31OyZfQrrGPeBNxG3QZg==}
+  '@plumeria/compiler@22.7.5':
+    resolution: {integrity: sha512-k7dcceei0PyPJVANB2mjIDVX2Jyi6wamXxZpIGVStDpYdMVCoiVZFQZ4LDFuF22VcZcuLriMkjdiwnCBNd9Bxg==}
     engines: {node: '>=20'}
 
-  '@plumeria/core@22.7.2':
-    resolution: {integrity: sha512-PPsrE9/HLoz8qmkhVrIngzUO6qJi20ZMUxEBZBAhneQWut/OWOaI2umMrBF+Xx0puCbyjLUntuzLZdzkQl3EUw==}
+  '@plumeria/core@22.7.5':
+    resolution: {integrity: sha512-Cyem8Ytv0AxIzh7t3bi5rtweD5i3rDvMZYnwV713PSMqTkc4pJxjIVfKsyytwFwhP/vkiWbHLoeVRgGN11iKRQ==}
 
-  '@plumeria/eslint-plugin@22.7.2':
-    resolution: {integrity: sha512-fQh3Cmj23+jDvyldhVnSA3p9kS9dIeQGMuDXMFxF28XwS+kJoQ0ZWaDMcsawRsgZeSYQQtAG0FJXXpK1DiQQww==}
+  '@plumeria/eslint-plugin@22.7.5':
+    resolution: {integrity: sha512-Lyhnjm22LKxAuwmlJ1vtv9pBc7w8r3cbJio+8x7dhHM1P6nkLRTh89Vodv25ztBtuUKT7usjo5a7norECMi4Vg==}
     hasBin: true
 
-  '@plumeria/next-plugin@22.7.2':
-    resolution: {integrity: sha512-reF0LhgyYP2WlTf2C42NZMYcEOJeGIBApNhA4+wAKYyJDOGoHqcka/emo1PFFN7TlWvINfEBpulcR19XtdtzdQ==}
+  '@plumeria/next-plugin@22.7.5':
+    resolution: {integrity: sha512-qTlvBhbkw5Axkr4OTDR+QpvGbqOHrrRmjJzOH1eDwbn7w3180tJfjVTc2bJsxq5XWSQyD/i8EE0/EpEst4hUWA==}
 
-  '@plumeria/turbopack-loader@22.7.2':
-    resolution: {integrity: sha512-/0oI/fBr2PMbmJkI1ONuXxlIZRhoJPaHgSrX1JvqxRgv4GIAGIasLEyTOuWsSUtuCCoEgkifjPmjb9aYzmYr/Q==}
+  '@plumeria/turbopack-loader@22.7.5':
+    resolution: {integrity: sha512-JkWeLTwOdloQV/rPeTP6pesRra+1tiC7+fA8ajRQV2XVW+beH6feVhYZW5X8ZAMU9g7ft3huLPr3RQDBlMloJg==}
 
   '@shikijs/core@3.19.0':
     resolution: {integrity: sha512-L7SrRibU7ZoYi1/TrZsJOFAnnHyLTE1SwHG1yNWjZIVCqjOEmCSuK2ZO9thnRbJG6TOkPp+Z963JmpCNw5nzvA==}
@@ -1893,34 +1893,34 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.87.0':
     optional: true
 
-  '@plumeria/compiler-android-arm64@22.7.2':
+  '@plumeria/compiler-android-arm64@22.7.5':
     optional: true
 
-  '@plumeria/compiler-darwin-arm64@22.7.2':
+  '@plumeria/compiler-darwin-arm64@22.7.5':
     optional: true
 
-  '@plumeria/compiler-darwin-x64@22.7.2':
+  '@plumeria/compiler-darwin-x64@22.7.5':
     optional: true
 
-  '@plumeria/compiler-freebsd-x64@22.7.2':
+  '@plumeria/compiler-freebsd-x64@22.7.5':
     optional: true
 
-  '@plumeria/compiler-linux-arm-gnueabihf@22.7.2':
+  '@plumeria/compiler-linux-arm-gnueabihf@22.7.5':
     optional: true
 
-  '@plumeria/compiler-linux-arm64-gnu@22.7.2':
+  '@plumeria/compiler-linux-arm64-gnu@22.7.5':
     optional: true
 
-  '@plumeria/compiler-linux-arm64-musl@22.7.2':
+  '@plumeria/compiler-linux-arm64-musl@22.7.5':
     optional: true
 
-  '@plumeria/compiler-linux-x64-gnu@22.7.2':
+  '@plumeria/compiler-linux-x64-gnu@22.7.5':
     optional: true
 
-  '@plumeria/compiler-linux-x64-musl@22.7.2':
+  '@plumeria/compiler-linux-x64-musl@22.7.5':
     optional: true
 
-  '@plumeria/compiler-wasm32-wasi@22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@plumeria/compiler-wasm32-wasi@22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
     dependencies:
       '@napi-rs/wasm-runtime': 1.2.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
     transitivePeerDependencies:
@@ -1928,37 +1928,37 @@ snapshots:
       - '@emnapi/runtime'
     optional: true
 
-  '@plumeria/compiler-win32-arm64-msvc@22.7.2':
+  '@plumeria/compiler-win32-arm64-msvc@22.7.5':
     optional: true
 
-  '@plumeria/compiler-win32-x64-msvc@22.7.2':
+  '@plumeria/compiler-win32-x64-msvc@22.7.5':
     optional: true
 
-  '@plumeria/compiler@22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@plumeria/compiler@22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
     optionalDependencies:
-      '@plumeria/compiler-android-arm64': 22.7.2
-      '@plumeria/compiler-darwin-arm64': 22.7.2
-      '@plumeria/compiler-darwin-x64': 22.7.2
-      '@plumeria/compiler-freebsd-x64': 22.7.2
-      '@plumeria/compiler-linux-arm-gnueabihf': 22.7.2
-      '@plumeria/compiler-linux-arm64-gnu': 22.7.2
-      '@plumeria/compiler-linux-arm64-musl': 22.7.2
-      '@plumeria/compiler-linux-x64-gnu': 22.7.2
-      '@plumeria/compiler-linux-x64-musl': 22.7.2
-      '@plumeria/compiler-wasm32-wasi': 22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@plumeria/compiler-win32-arm64-msvc': 22.7.2
-      '@plumeria/compiler-win32-x64-msvc': 22.7.2
+      '@plumeria/compiler-android-arm64': 22.7.5
+      '@plumeria/compiler-darwin-arm64': 22.7.5
+      '@plumeria/compiler-darwin-x64': 22.7.5
+      '@plumeria/compiler-freebsd-x64': 22.7.5
+      '@plumeria/compiler-linux-arm-gnueabihf': 22.7.5
+      '@plumeria/compiler-linux-arm64-gnu': 22.7.5
+      '@plumeria/compiler-linux-arm64-musl': 22.7.5
+      '@plumeria/compiler-linux-x64-gnu': 22.7.5
+      '@plumeria/compiler-linux-x64-musl': 22.7.5
+      '@plumeria/compiler-wasm32-wasi': 22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@plumeria/compiler-win32-arm64-msvc': 22.7.5
+      '@plumeria/compiler-win32-x64-msvc': 22.7.5
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  '@plumeria/core@22.7.2':
+  '@plumeria/core@22.7.5':
     dependencies:
       cssdefs: 1.2.0
 
-  '@plumeria/eslint-plugin@22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@plumeria/eslint-plugin@22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
     dependencies:
-      '@plumeria/compiler': 22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@plumeria/compiler': 22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
       oxlint: 1.87.0
       zss-engine: 3.6.1
     transitivePeerDependencies:
@@ -1967,19 +1967,19 @@ snapshots:
       - oxlint-tsgolint
       - vite-plus
 
-  '@plumeria/next-plugin@22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@plumeria/next-plugin@22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
     dependencies:
-      '@plumeria/eslint-plugin': 22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@plumeria/turbopack-loader': 22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@plumeria/eslint-plugin': 22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@plumeria/turbopack-loader': 22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
       - oxlint-tsgolint
       - vite-plus
 
-  '@plumeria/turbopack-loader@22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@plumeria/turbopack-loader@22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
     dependencies:
-      '@plumeria/compiler': 22.7.2(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+      '@plumeria/compiler': 22.7.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
       zss-engine: 3.6.1
     transitivePeerDependencies:
       - '@emnapi/core'
